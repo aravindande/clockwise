@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+.env.local
+.firebaserc
+functions/.env
+functions/.env.local
+functions/node_modules
+public/firebase-messaging-sw.js
+firebase-debug.log
