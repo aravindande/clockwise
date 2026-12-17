@@ -1,0 +1,19 @@
+{
+  "name": "clockwise",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "predev": "node scripts/make-sw.mjs",
+    "dev": "vite",
+    "prebuild": "node scripts/make-sw.mjs",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "firebase": "^10.12.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}

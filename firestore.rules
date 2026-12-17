@@ -1,0 +1,15 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Each signed-in user can read and write only their own week.
+    match /users/{uid} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+    }
+
+    // Email codes are written and checked only by Cloud Functions (admin access), never by the app.
+    match /otpCodes/{id} {
+      allow read, write: if false;
+    }
+  }
+}

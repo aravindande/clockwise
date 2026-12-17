@@ -1,0 +1,12 @@
+{
+  "apiKey": "YOUR-FIREBASE-WEB-API-KEY",
+  "authDomain": "YOUR-PROJECT-ID.firebaseapp.com",
+  "projectId": "YOUR-PROJECT-ID",
+  "messagingSenderId": "YOUR-SENDER-ID",
+  "appId": "YOUR-APP-ID",
+  "vapidKey": "YOUR-WEB-PUSH-KEY",
+  "features": {
+    "emailCode": false,
+    "pushLive": false
+  }
+}
